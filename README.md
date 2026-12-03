@@ -2,8 +2,6 @@
 
 A single-file, working demo of a weather.gov-style page with accessibility fixes applied. It was built for a CECS 448 accessibility evaluation to show the recommended fixes in action, not just describe them.
 
-**Live demo:** https://jmatinyan.github.io/weather-accessibility-demo/
-
 ## What it shows
 
 - **Images (WCAG 1.1.1, 1.4.1):** Hazard map alerts are described in text and labeled so they do not rely on color alone.
