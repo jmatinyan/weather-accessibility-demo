@@ -2,7 +2,7 @@
 
 A single-file, working demo of a weather.gov-style page with accessibility fixes applied. It was built for a CECS 448 accessibility evaluation to show the recommended fixes in action, not just describe them.
 
-**Live demo:** https://YOUR-USERNAME.github.io/weather-accessibility-demo/
+**Live demo:** https://jmatinyan.github.io/weather-accessibility-demo/
 
 ## What it shows
 
